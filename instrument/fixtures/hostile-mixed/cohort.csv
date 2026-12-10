@@ -1,0 +1,7 @@
+rule_id,dimension,first_opportunity,last_opportunity
+a,adaptation,1,3
+b,adaptation,1,3
+c,timing,1,3
+d,timing,1,3
+e,autonomy,1,3
+f,autonomy,1,3

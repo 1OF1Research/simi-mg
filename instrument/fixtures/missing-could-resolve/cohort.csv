@@ -1,0 +1,3 @@
+rule_id,dimension,first_opportunity,last_opportunity
+a,timing,1,2
+b,timing,1,2

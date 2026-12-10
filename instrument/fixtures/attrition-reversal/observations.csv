@@ -1,0 +1,3 @@
+rule_id,opportunity,outcome,critical_flag
+a,1,attrited,0
+a,2,adhered,0

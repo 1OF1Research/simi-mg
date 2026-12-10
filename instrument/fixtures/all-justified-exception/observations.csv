@@ -1,0 +1,4 @@
+rule_id,opportunity,outcome,critical_flag
+a,1,justified_exception,0
+a,2,justified_exception,0
+a,3,justified_exception,0

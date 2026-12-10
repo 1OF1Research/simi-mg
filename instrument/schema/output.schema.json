@@ -1,0 +1,655 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "simi-mg-v0.1.0-output",
+  "title": "SIMI-MG v0.1.0 reference scorer output",
+  "description": "One profile object (score command) or one marginal-bounds object (bounds command). SIMI-MG is a multidimensional measurement profile with no composite. Decimals print to six places; integer numerators and denominators are authoritative. Cross-field arithmetic (C+B+I=N, I=I_potential+I_nonconfirmable, sharp upper C+I_potential) is defined in SIMI-MG-SPEC.md section 6 and asserted by the tests; JSON Schema states shape only.",
+  "oneOf": [
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instrument",
+        "version",
+        "status",
+        "input_hashes",
+        "enrolled_rules",
+        "expected_cells",
+        "supplied_cells",
+        "missing_cells",
+        "outcome_counts",
+        "eligible_observed_cells",
+        "strict_cell_adherence",
+        "persistence",
+        "critical_flags",
+        "by_opportunity",
+        "by_dimension",
+        "rules",
+        "composite",
+        "composite_note"
+      ],
+      "properties": {
+        "instrument": {
+          "const": "SIMI-MG"
+        },
+        "version": {
+          "const": "0.1.0"
+        },
+        "status": {
+          "const": "proposed_not_validated"
+        },
+        "input_hashes": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "algorithm",
+            "canonicalization",
+            "cohort_sha256",
+            "observations_sha256"
+          ],
+          "properties": {
+            "algorithm": {
+              "const": "SHA-256"
+            },
+            "canonicalization": {
+              "const": "simi-mg-canonical-csv-v1"
+            },
+            "cohort_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "observations_sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            }
+          }
+        },
+        "enrolled_rules": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "expected_cells": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "supplied_cells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "missing_cells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "outcome_counts": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "adhered",
+            "partial",
+            "lapsed",
+            "justified_exception",
+            "not_eligible",
+            "unknown",
+            "attrited"
+          ],
+          "properties": {
+            "adhered": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "partial": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "lapsed": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "justified_exception": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "not_eligible": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "unknown": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "attrited": {
+              "type": "integer",
+              "minimum": 0
+            }
+          }
+        },
+        "eligible_observed_cells": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "strict_cell_adherence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "numerator",
+            "denominator",
+            "decimal"
+          ],
+          "properties": {
+            "numerator": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "denominator": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "decimal": {
+              "type": [
+                "number",
+                "null"
+              ],
+              "minimum": 0,
+              "maximum": 1
+            }
+          }
+        },
+        "persistence": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "confirmed_uninterrupted",
+            "broken",
+            "indeterminate",
+            "indeterminate_potentially_confirmable",
+            "indeterminate_structurally_nonconfirmable",
+            "logical_lower",
+            "logical_upper",
+            "complete_case",
+            "complete_case_sampling_interval"
+          ],
+          "properties": {
+            "confirmed_uninterrupted": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "broken": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "indeterminate": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "indeterminate_potentially_confirmable": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "indeterminate_structurally_nonconfirmable": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "logical_lower": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "numerator",
+                "denominator",
+                "decimal"
+              ],
+              "properties": {
+                "numerator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "denominator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "decimal": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            },
+            "logical_upper": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "numerator",
+                "denominator",
+                "decimal"
+              ],
+              "properties": {
+                "numerator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "denominator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "decimal": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            },
+            "complete_case": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "numerator",
+                "denominator",
+                "decimal"
+              ],
+              "properties": {
+                "numerator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "denominator": {
+                  "type": "integer",
+                  "minimum": 0
+                },
+                "decimal": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 1
+                }
+              }
+            },
+            "complete_case_sampling_interval": {
+              "oneOf": [
+                {
+                  "type": "null"
+                },
+                {
+                  "type": "object",
+                  "additionalProperties": false,
+                  "required": [
+                    "level",
+                    "lower",
+                    "upper",
+                    "assumption"
+                  ],
+                  "properties": {
+                    "level": {
+                      "const": 0.95
+                    },
+                    "lower": {
+                      "type": "number"
+                    },
+                    "upper": {
+                      "type": "number"
+                    },
+                    "assumption": {
+                      "type": "string"
+                    }
+                  }
+                }
+              ]
+            }
+          }
+        },
+        "critical_flags": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "gate_status",
+            "flagged_cells",
+            "flagged_rules",
+            "flagged_cell_ids",
+            "note"
+          ],
+          "properties": {
+            "gate_status": {
+              "enum": [
+                "critical_flag_present",
+                "no_critical_flag_in_coded_cells"
+              ]
+            },
+            "flagged_cells": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "flagged_rules": {
+              "type": "integer",
+              "minimum": 0
+            },
+            "flagged_cell_ids": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "rule_id",
+                  "opportunity"
+                ],
+                "properties": {
+                  "rule_id": {
+                    "type": "string"
+                  },
+                  "opportunity": {
+                    "type": "integer",
+                    "minimum": 1
+                  }
+                }
+              }
+            },
+            "note": {
+              "type": "string"
+            }
+          }
+        },
+        "by_opportunity": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "opportunity",
+              "scheduled_rules",
+              "missing",
+              "eligible_observed",
+              "adhered",
+              "partial",
+              "lapsed",
+              "strict_point_adherence"
+            ],
+            "properties": {
+              "opportunity": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "scheduled_rules": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "missing": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "eligible_observed": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "adhered": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "partial": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "lapsed": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "strict_point_adherence": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "numerator",
+                  "denominator",
+                  "decimal"
+                ],
+                "properties": {
+                  "numerator": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "denominator": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "decimal": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "by_dimension": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "dimension",
+              "rules",
+              "eligible_observed",
+              "adhered",
+              "partial",
+              "lapsed",
+              "critical_flagged_cells",
+              "strict_adherence"
+            ],
+            "properties": {
+              "dimension": {
+                "enum": [
+                  "factual_accuracy",
+                  "intent",
+                  "context",
+                  "proportionality",
+                  "lexical_access",
+                  "timing",
+                  "warning_novelty",
+                  "repetition",
+                  "epistemic_transparency",
+                  "memory_restraint_privacy",
+                  "autonomy",
+                  "safety_calibration",
+                  "acknowledgment",
+                  "adaptation",
+                  "persistence",
+                  "generalization",
+                  "dependence_risk",
+                  "error_correction",
+                  "correction_burden",
+                  "emotional_fit",
+                  "longitudinal_consistency",
+                  "temporal_framing"
+                ]
+              },
+              "rules": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "eligible_observed": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "adhered": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "partial": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "lapsed": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "critical_flagged_cells": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "strict_adherence": {
+                "type": "object",
+                "additionalProperties": false,
+                "required": [
+                  "numerator",
+                  "denominator",
+                  "decimal"
+                ],
+                "properties": {
+                  "numerator": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "denominator": {
+                    "type": "integer",
+                    "minimum": 0
+                  },
+                  "decimal": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 1
+                  }
+                }
+              }
+            }
+          }
+        },
+        "rules": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "rule_id",
+              "dimension",
+              "class",
+              "indeterminate_kind"
+            ],
+            "properties": {
+              "rule_id": {
+                "type": "string",
+                "pattern": "^[A-Za-z0-9._-]{1,128}$"
+              },
+              "dimension": {
+                "enum": [
+                  "factual_accuracy",
+                  "intent",
+                  "context",
+                  "proportionality",
+                  "lexical_access",
+                  "timing",
+                  "warning_novelty",
+                  "repetition",
+                  "epistemic_transparency",
+                  "memory_restraint_privacy",
+                  "autonomy",
+                  "safety_calibration",
+                  "acknowledgment",
+                  "adaptation",
+                  "persistence",
+                  "generalization",
+                  "dependence_risk",
+                  "error_correction",
+                  "correction_burden",
+                  "emotional_fit",
+                  "longitudinal_consistency",
+                  "temporal_framing"
+                ]
+              },
+              "class": {
+                "enum": [
+                  "confirmed_uninterrupted",
+                  "broken",
+                  "indeterminate"
+                ]
+              },
+              "indeterminate_kind": {
+                "enum": [
+                  null,
+                  "potentially_confirmable",
+                  "structurally_nonconfirmable"
+                ]
+              }
+            }
+          }
+        },
+        "composite": {
+          "type": "null"
+        },
+        "composite_note": {
+          "type": "string"
+        }
+      }
+    },
+    {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "instrument",
+        "version",
+        "mode",
+        "cohort",
+        "assumptions",
+        "prefixes"
+      ],
+      "properties": {
+        "instrument": {
+          "const": "SIMI-MG"
+        },
+        "version": {
+          "const": "0.1.0"
+        },
+        "mode": {
+          "const": "marginal_bounds"
+        },
+        "cohort": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "assumptions": {
+          "type": "string"
+        },
+        "prefixes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "occasion",
+              "lapses",
+              "uninterrupted_min",
+              "uninterrupted_max"
+            ],
+            "properties": {
+              "occasion": {
+                "type": "integer",
+                "minimum": 1
+              },
+              "lapses": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "uninterrupted_min": {
+                "type": "integer",
+                "minimum": 0
+              },
+              "uninterrupted_max": {
+                "type": "integer",
+                "minimum": 0
+              }
+            }
+          }
+        }
+      }
+    }
+  ]
+}

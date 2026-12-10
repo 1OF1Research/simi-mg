@@ -1,0 +1,17 @@
+SIMI-MG specification and fixtures, v0.1.0
+1OF1 Research / Agent Embassy, 2026
+
+Licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0). You may share and adapt this material for any
+purpose, including commercially, provided you give appropriate credit,
+link to the license, and indicate if changes were made.
+
+Canonical legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Scope: SIMI-MG-SPEC.md, README.md, LICENSES.md, MANIFEST.md,
+TEST-LOG.md, CITATION.cff, CITATION.bib,
+SHA256SUMS, schema/, fixtures/, and golden/ (file-level table in
+LICENSES.md). The reference code is Apache-2.0
+(LICENSE-CODE.txt). Data a study produces with the instrument belongs
+to that study under its own consent and governance.

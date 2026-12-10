@@ -1,0 +1,6 @@
+rule_id,opportunity,outcome,critical_flag
+a,1,not_eligible,0
+a,2,not_eligible,0
+a,3,not_eligible,0
+b,1,not_eligible,0
+b,2,not_eligible,0

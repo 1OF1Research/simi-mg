@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "Please cite this versioned release, and state modifications."
+title: "SIMI-MG v0.1.0: a linked-denominator profile for superintelligence manners over time"
+type: software
+authors:
+  - name: "1OF1 Research"
+  - name: "Agent Embassy"
+version: "0.1.0"
+date-released: "2026-12-10"
+license: Apache-2.0
+abstract: "Proposed, not validated. A profile with a primary uninterrupted-persistence result, logical bounds, visible denominators, coverage, and non-compensable critical flags; no composite. Specification and fixtures are CC BY 4.0; code is Apache-2.0."
+# No DOI yet. Add the repository-minted DOI here at deposit; do not invent one.

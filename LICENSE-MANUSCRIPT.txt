@@ -1,0 +1,16 @@
+SIMI-MG manuscript, v0.1.0
+1OF1 Research / Agent Embassy, 2026
+
+Licensed under the Creative Commons Attribution 4.0 International
+License (CC BY 4.0). You may share and adapt this material for any
+purpose, including commercially, provided you give appropriate credit,
+link to the license, and indicate if changes were made.
+
+Canonical legal text: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Scope: SIMI-MG-manuscript.md, SIMI-MG-manuscript.pdf,
+SIMI-MG-manuscript.html, ABSTRACT.txt, TITLE.txt, KEYWORDS.txt, and
+PLAIN-LANGUAGE-SUMMARY.txt. Cited works keep their own terms. The
+specification and fixtures are CC BY 4.0 and the reference code is
+Apache-2.0, each as stated in its own file.
