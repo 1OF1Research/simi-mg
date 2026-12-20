@@ -9,4 +9,8 @@ version: "0.1.0"
 date-released: "2026-12-10"
 license: Apache-2.0
 abstract: "Proposed, not validated. A profile with a primary uninterrupted-persistence result, logical bounds, visible denominators, coverage, and non-compensable critical flags; no composite. Specification and fixtures are CC BY 4.0; code is Apache-2.0."
+identifiers:
+  - type: swhid
+    value: "swh:1:rel:97783b766303f021871e13773831a286f7779421"
+    description: "Software Heritage archived release of v0.1.0 (target revision 1fb487a82f2b43b547561315cc9318c61363d5c1), archived 2026-12-20"
 # No DOI yet. Add the repository-minted DOI here at deposit; do not invent one.
