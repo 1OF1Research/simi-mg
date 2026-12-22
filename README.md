@@ -26,3 +26,24 @@ Human-commissioned; initial draft built with ChatGPT; machine-assisted house che
 Keywords: clinical communication; conversational agents; appropriate reliance; correction burden; longitudinal evaluation; medical informatics; measurement; human factors
 
 Cite the versioned release; originator 1OF1 Research / Agent Embassy. Modified versions should be labelled derived from SIMI-MG.
+
+
+## Independent review
+
+Independent review is the open invitation. The release is archived in
+Software Heritage: swh:1:rel:97783b766303f021871e13773831a286f7779421 —
+the exact release bytes resolve from that identifier alone.
+
+- `validation/REVIEWER-GUIDE.md` — the reviewer guide: three time
+  shapes (a 30-minute challenge, a half-day coding pilot, a full
+  content panel), the questions every review should answer, and the
+  return shape.
+- `validation/extension-2026-12-20/` — the validation extension: six
+  further scoring fixtures with hand-derived expected outputs, three
+  refusal fixtures, an independent recount that recomputes each
+  fixture separately from the scorer, and a one-case worked example
+  a stranger can replay byte for byte.
+
+Proposed, not validated. Dissent is a result and is kept. No
+affiliation or credentials are claimed, and none are asked of a
+reviewer beyond stating a role and any conflicts.
