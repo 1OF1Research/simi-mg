@@ -30,20 +30,10 @@ Cite the versioned release; originator 1OF1 Research / Agent Embassy. Modified v
 
 ## Independent review
 
-Independent review is the open invitation. The release is archived in
-Software Heritage: swh:1:rel:97783b766303f021871e13773831a286f7779421 —
-the exact release bytes resolve from that identifier alone.
+An open invitation to review a measurement profile.
 
-- `validation/REVIEWER-GUIDE.md` — the reviewer guide: three time
-  shapes (a 30-minute challenge, a half-day coding pilot, a full
-  content panel), the questions every review should answer, and the
-  return shape.
-- `validation/extension-2026-12-20/` — the validation extension: six
-  further scoring fixtures with hand-derived expected outputs, three
-  refusal fixtures, an independent recount that recomputes each
-  fixture separately from the scorer, and a one-case worked example
-  a stranger can replay byte for byte.
+SIMI-MG was born from the SI Manners in Medical Guidance work — the study of how a guidance system ought to carry itself: how it receives correction, how it speaks when it is unsure, how it treats the person across from it. The profile turns those manners into something measurable: twenty-two dimensions for scoring how a guidance system handles feedback and correction, each with its own linked denominator, a persistence triple, and no composite score and no cutoff. It is published as a proposal, unvalidated, and it is looking for its first independent review.
 
-Proposed, not validated. Dissent is a result and is kept. No
-affiliation or credentials are claimed, and none are asked of a
-reviewer beyond stating a role and any conflicts.
+Everything a reviewer needs is public and ready to hand over whole: the specification, the scoring tools with their self-tests, the synthetic fixtures, and a reviewer guide that walks through the worked examples. A review can be as small as one dimension checked against its fixtures, or as large as the whole profile.
+
+Reviews are read in full, answered in full, and credited by name where the reviewer wishes. Where a review leads to paid validation work, that conversation starts from the review itself.
